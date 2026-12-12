@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyPulse | Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="dash-header">
+      <h1>SkyPulse Weather</h1>
+      <p>Real-time weather and 5-day forecast powered by Open-Meteo</p>
+    </header>
+
+    <!-- Search Form -->
+    <form id="search-form" class="search-bar" novalidate>
+      <input 
+        type="text" 
+        id="city-input" 
+        placeholder="Enter city name (e.g., Jabalpur, Pune, Tokyo)..." 
+        autocomplete="off"
+      >
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <!-- Status / Loading / Error Area -->
+    <p id="status-msg" class="status-msg" role="status" aria-live="polite"></p>
+
+    <!-- Current Weather Card (Populated by JS) -->
+    <section id="current-weather" class="current-card hidden" aria-label="Current weather"></section>
+
+    <!-- 5-Day Forecast Section (Populated by JS) -->
+    <section id="forecast-section" class="forecast-section hidden" aria-label="5-day forecast">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast-grid" class="forecast-grid"></div>
+    </section>
+  </main>
+</body>
+</html>
